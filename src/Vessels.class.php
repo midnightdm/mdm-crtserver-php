@@ -8,7 +8,7 @@ if(php_sapi_name() !='cli') { exit('No direct script access allowed.');}
 
 class Vessel {
   public $tags = array(
-    'vesselName', 'vesselID', 'vesselHasImage', 'vesselImageUrl', 'vesselType', 'vesselWatchOn'
+    'vesselName', 'vesselID', 'vesselHasImage', 'vesselImageUrl', 'vesselType', 'vesselWatchOn', 'vesselRecordAddedTS'
   );
   public $vesselName;  
   public $vesselID;
@@ -17,6 +17,7 @@ class Vessel {
   public $vesselType;
   public $vesselWatchOn;
   public $daemonCallback;
+  public $vesselRecordAddedTS;
 
   public function __construct($dataArr, $daemonCB) {
     $this->daemonCallback = $daemonCB;

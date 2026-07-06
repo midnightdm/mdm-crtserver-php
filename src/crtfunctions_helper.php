@@ -129,8 +129,8 @@ function grab_protected($url, $user, $pw){
 //Send data to a page using the POST method with cURL
 function post_page($url, $data=array('postvar1' => 'value1')) {
   $ch = curl_init();
-  //UA last updated 5/22/25
   $ua = "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/89.0.4389.114 Safari/537.36";
+
   curl_setopt($ch, CURLOPT_RETURNTRANSFER, TRUE);
   curl_setopt($ch, CURLOPT_FOLLOWLOCATION, true);
   curl_setopt($ch, CURLOPT_USERAGENT, $ua);
@@ -139,23 +139,26 @@ function post_page($url, $data=array('postvar1' => 'value1')) {
   curl_setopt($ch, CURLOPT_URL, $url);
   curl_setopt($ch, CURLOPT_VERBOSE, true);
 
-  
-  // Convert PHP array to JSON for MongoDB REST API
-  $json_data = json_encode($data, JSON_FORCE_OBJECT);
-  
+  // Correct JSON encoding (NO JSON_FORCE_OBJECT)
+  $json_data = json_encode($data);
+
   curl_setopt($ch, CURLOPT_POST, 1);
   curl_setopt($ch, CURLOPT_POSTFIELDS, $json_data);
-  curl_setopt($ch, CURLOPT_HTTPHEADER, array('Content-Type: application/json'));
-  
+  curl_setopt($ch, CURLOPT_HTTPHEADER, array(
+      'Content-Type: application/json',
+      'Content-Length: ' . strlen($json_data)
+  ));
+
   $result = curl_exec($ch);
-  
+
   if (curl_errno($ch)) {
-   flog("CURL error-> Num: " .curl_errno($ch) ." Msg:". curl_error($ch) . "\n");
+    flog("CURL error-> Num: " .curl_errno($ch) ." Msg:". curl_error($ch) . "\n");
   }
-  
+
   curl_close($ch);
   return $result;
 }
+
 
 
 //Send data to a page using the PUT method with cURL

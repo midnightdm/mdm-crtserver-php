@@ -191,7 +191,7 @@ class ZONE {
     public static $m532 = ["at mile 532, 9.5 abv Lock 13, 3 blw Sabula drawbridge","at mile 532, 9.5 miles above Lock 13 and 3 miles below the sub Bula drawbridge", 532];
     public static $m533 = ["at mile 533, 10.5 abv Lock 13, 2 blw Sabula drawbridge","at mile 533, 10.5 miles above Lock 13 and 2 miles below the sub Bula drawbridge", 533];
     public static $m534 = ["at marker 534 1 mile below Sabula drawbridge","at marker 534, 1 mile below the sub Bula drawbridge", 534];
-    public static $msabula = ["In Island City Harbor at Sabula", "in Island City Harbor at sub Bula", 534];
+    public static $msabula = ["In Island City Harbor at Sabula", "in Island City Harbor at sub Bula", 535];
     public static $m535 = ["at marker 535 Sabula drawbridge","at marker 535, the sub Bula drawbridge", 535];
     public static $m536 = ["at marker 536 1 mile above Sabula drawbridge","at marker 536, 1 mile above the sub Bula drawbridge", 536];
     public static $m537 = ["at Savanna, IL 2 miles above Sabula drawbridge","at Savanna Illinois, 2 miles above the sub Bula drawbridge", 537];
@@ -298,7 +298,7 @@ class ZONE {
     public static $mus20bridge = ["at US 20 bridge, Dubuque", "at the US Highway 20 bridge in Dubuque, Iowa", 581];
     public static $mdubuquerrdrawbridge = ["at Dubuque RR drawbridge", "at Dubuque's railroad drawbridge", 580];
     public static $mus61bridge = ["at US 61 bridge, Dubuque", "at the US Highway 61 bridge in Dubuque, Iowa", 579];
-    public static $mlock12 = ["at Lock 12, Bellevue", "at Lock and Dam 12 in Bellevue, Iowa", 557];
+    public static $mlock12 = ["at Lock 12, Bellevue", "at Lock and Dam 12 in Bellevue, Iowa", 556];
     public static $malpha = ["3 miles N of Lock 13", "3 miles north of Lock 13", 525];
     public static $mbravo = ["at Lock 13, Fulton", "at Lock 13 by Fulton, Illinois", 522];
     public static $mcharlie = ["at RR drawbridge, Clinton", "at Clinton's railroad drawbridge", 518];

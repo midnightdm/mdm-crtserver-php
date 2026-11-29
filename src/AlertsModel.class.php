@@ -135,9 +135,9 @@ class AlertsModel extends Firestore {
 
   public function triggerEvent($event, $liveObj) {
       //Error check for bad region data
-      if(!isset($liveObj->liveRegion)) {
-        $liveObj->liveRegion = $liveObj->liveLocation->determineRegion();
-      }
+      // if(!isset($liveObj->liveRegion)) {
+      //   $liveObj->liveRegion = $liveObj->liveLocation->determineRegion();
+      // }
       if($liveObj->liveRegion=="outside") {
         error_log("Triggered event $event for {$liveObj->liveName} has 'outside' region label.");
         return;
@@ -146,7 +146,8 @@ class AlertsModel extends Firestore {
       //Error check for valid event code
       $codes = array(
         "alphada", "alphaua", "alphadp", "alphaup", "bravoda", "bravoua", "bravodp", "bravoup", "charlieda", "charlieua", "charliedp", "charlieup", "deltada", "deltaua", "deltadp", "deltaup", "detecta", "detectp","albany", "camanche", "beaverua", "beaverda", 
-        "echoda", "echoua", "echodp", "echoup", "foxtrotda", "foxtrotua", "foxtrotup", "foxtrotua", "golfda", "golfua", "golfdp", "golfup", "hotelda", "hotelua","hoteldp","hotelup","sabula",    
+        "echoda", "echoua", "echodp", "echoup", "foxtrotda", "foxtrotua", "foxtrotup", "foxtrotua", "golfda", "golfua", "golfdp", "golfup", "hotelda", "hotelua","hoteldp","hotelup","sabula", "indiada", "indiaua", "indiadp", "indiaup", "julietda", "julietua", "julietdp", "julietup",
+        "kiloda", "kiloua", "kilodp", "kiloup", "limada", "limaua", "limadp", "limaup", "mikeda", "mikeua", "mikedp", "mikeup", "novemberda", "novemberua", "novemberdp", "novemberup",    
       
          "m360up", "m361up", "m362up", "m363up", "m364up", "m365up", "m366up", "m367up", "m368up", "m369up", "m370up", "m371up", "m372up", "m373up", "m374up", "m375up", "m376up", "m377up", "m378up", "m379up", "m380up", "m381up", "m382up", "m383up", "m384up", "m385up", "m386up", "m387up", "m388up", "m389up", "m390up", "m391up", "m392up", "m393up", "m394up", "m395up", "m396up", "m397up", "m398up", "m399up", "m400up", "m401up", "m402up", "m403up", "m404up", "m405up", "m406up", "m407up", "m408up", "m409up", "m410up", "m411up", "m412up", "m413up", "m414up", "m415up", "m416up", "m417up", "m418up", "m419up", "m420up", "m421up", "m422up", "m423up", "m424up", "m425up", "m426up", "m427up", "m428up", "m429up", "m430up", "m431up", "m432up", "m433up", "m434up", "m435up", "m436up", "m437up", "m438up", "m439up", "m440up", "m441up", "m442up", "m443up", "m444up", "m445up", "m446up", "m447up", "m448up", "m449up", "m450up", "m451up", "m452up", "m453up", "m454up", "m455up", "m456up", "m457up", "m458up", "m459up", "m460up", "m461up", "m462up", "m463up", "m464up", "m465up", "m466up", "m466up", "m467up", "m466up", "m466up", "m467up", "m468up", "m469up", "m470up", "m471up", "m472up", "m473up", "m474up", "m475up", "m476up", "m477up", "m478up", "m479up", "m480up", "m481up", "m482up", "m483up", "m484up", "m485up", "m486up", "m487up", "m488up", "m489up", "m490up", "m491up", "m492up", "m493up", "m494up", "m495up", "m496up", "m497up", "m498up", "m499up", "m500up", "m501up", "m502up", "m503up", "m504up", "m505up", "m506up", "m507up", "m508up", "m509up", "m510up", "m511up", "m512up", "m513up", "m514up", "m515up", "m516up", "m517up", "m518up", "m519up", "m520up", "m521up", "m522up", "m523up", "m524up", "m525up", "m526up", "m527up", "m528up", "m529up", "m530up", "m531up", "m532up", "m533up", "m534up", "m535up", "m536up", "m537up", "m538up", "m539up", "m540up", "m541up", "m542up", "m543up", "m544up", "m545up", "m546up", "m547up", "m548up", "m549up", "m550up", "m551up", "m552up", "m553up", "m554up", "m555up", "m556up", "m557up", "m558up", "m559up", "m560up", "m561up", "m562up", "m563up", "m564up", "m565up", "m566up", "m567up", "m568up", "m569up", "m566up", "m567up", "m568up", "m569up", "m570up", "m571up", "m572up", "m573up", "m574up", "m575up", "m576up", "m577up", "m578up",
       
@@ -163,7 +164,9 @@ class AlertsModel extends Firestore {
       }
 
       //Publish the event to the database if it passes waypoint type filter 
-      $filter = ["alphada", "alphaua", "alphadp", "alphaup", "bravoda", "bravoua", "bravodp", "bravoup", "charlieda", "charlieua", "charliedp", "charlieup", "deltada", "deltaua", "deltadp", "deltaup", "echoda", "echoua", "echodp", "echoup", "foxtrotda", "foxtrotua", "foxtrotup", "foxtrotua", "golfda", "golfua", "golfdp", "golfup", "hotelda", "hotelua","hoteldp","hotelup"];
+      $filter = ["alphada", "alphaua", "alphadp", "alphaup", "bravoda", "bravoua", "bravodp", "bravoup", "charlieda", "charlieua", "charliedp", "charlieup", "deltada", "deltaua", "deltadp", "deltaup", "echoda", "echoua", "echodp", "echoup", "foxtrotda", "foxtrotua", "foxtrotup", "foxtrotua", "golfda", "golfua", "golfdp", "golfup", 
+         "hotelda", "hotelua","hoteldp","hotelup", "indiada", "indiaua", "indiadp", "indiaup", "julietda", "julietua", "julietdp", "julietup", "kiloda", "kiloua", "kilodp", "kiloup", "limada", "limaua", "limadp", "limaup", "mikeda", "mikeua", "mikedp", "mikeup", "novemberda", "novemberua", "novemberdp", "novemberup"
+      ];
       if(in_array($event, $filter)) {
         if($this->publishAlertMessage($event, $liveObj)) {
           flog("\033[41m AlertsModel::triggerEvent(".$event.", ".$liveObj->liveName.") WAYPOINT PUBLISHED\033[0m\r\n");

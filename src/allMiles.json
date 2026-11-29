@@ -1,0 +1,1499 @@
+﻿[
+    {
+        "name":  "m632",
+        "label":  "Marker 632, 1 mi below Prarie duChien, WI",
+        "mile":  632
+    },
+    {
+        "name":  "m631",
+        "label":  "Marker 631, 2 mi below Prarie duChien, WI",
+        "mile":  631
+    },
+    {
+        "name":  "m630",
+        "label":  "Marker 630, 3 mi below Prarie duChien, WI",
+        "mile":  630
+    },
+    {
+        "name":  "m629",
+        "label":  "Marker 629, by Wyalusing State Park",
+        "mile":  629
+    },
+    {
+        "name":  "m628",
+        "label":  "Marker 628, 1 mile above Wyalusing, WI",
+        "mile":  628
+    },
+    {
+        "name":  "m627",
+        "label":  "Marker 627, by Wyalusing, WI",
+        "mile":  627
+    },
+    {
+        "name":  "m626",
+        "label":  "Marker 626, 1 mile below Wyalusing, WI",
+        "mile":  626
+    },
+    {
+        "name":  "m625",
+        "label":  "Marker 625, just above Clayton, IA",
+        "mile":  625
+    },
+    {
+        "name":  "m624",
+        "label":  "Marker 624, by Clayton, IA",
+        "mile":  624
+    },
+    {
+        "name":  "m623",
+        "label":  "Marker 623, by Bagley, WI",
+        "mile":  623
+    },
+    {
+        "name":  "m622",
+        "label":  "Marker 622, 1 mile below Bagley, WI",
+        "mile":  622
+    },
+    {
+        "name":  "m621",
+        "label":  "Marker 621, 2 miles below Bagley, WI",
+        "mile":  621
+    },
+    {
+        "name":  "m620",
+        "label":  "Marker 620, 5 miles above Lock 10",
+        "mile":  620
+    },
+    {
+        "name":  "m619",
+        "label":  "Marker 619, 4 miles above Lock 10",
+        "mile":  619
+    },
+    {
+        "name":  "m618",
+        "label":  "Marker 618, 3 miles above Lock 10",
+        "mile":  618
+    },
+    {
+        "name":  "m617",
+        "label":  "Marker 617, 2 miles above Lock 10",
+        "mile":  617
+    },
+    {
+        "name":  "m616",
+        "label":  "Marker 616, 1 mile above Lock 10",
+        "mile":  616
+    },
+    {
+        "name":  "mlock10",
+        "label":  "at Lock 10, Guttenberg",
+        "mile":  615
+    },
+    {
+        "name":  "m615",
+        "label":  "Marker 615, Lock 10 Guttenberg",
+        "mile":  615
+    },
+    {
+        "name":  "m614",
+        "label":  "Marker 614, Guttenberg, IA",
+        "mile":  614
+    },
+    {
+        "name":  "m613",
+        "label":  "Marker 613, 2 miles below Lock 10",
+        "mile":  613
+    },
+    {
+        "name":  "m612",
+        "label":  "Marker 612, 3 miles below Lock 10",
+        "mile":  612
+    },
+    {
+        "name":  "m611",
+        "label":  "Marker 611, 4 miles below Lock 10",
+        "mile":  611
+    },
+    {
+        "name":  "m610",
+        "label":  "Marker 610, 5 miles below Lock 10",
+        "mile":  610
+    },
+    {
+        "name":  "m609",
+        "label":  "Marker 609, by Turkey River Mounds",
+        "mile":  609
+    },
+    {
+        "name":  "m608",
+        "label":  "Marker 608, conjunction of Turkey River",
+        "mile":  608
+    },
+    {
+        "name":  "m607",
+        "label":  "Marker 607, 1 mile above Cassville, WI",
+        "mile":  607
+    },
+    {
+        "name":  "m606",
+        "label":  "Marker 606 by Cassville, WI",
+        "mile":  606
+    },
+    {
+        "name":  "m605",
+        "label":  "Marker 605, 1 mile below Cassville, WI",
+        "mile":  605
+    },
+    {
+        "name":  "m604",
+        "label":  "Marker 604, 2 miles below Cassville, WI",
+        "mile":  604
+    },
+    {
+        "name":  "m603",
+        "label":  "Marker 603 by N Buena Vista, IA",
+        "mile":  603
+    },
+    {
+        "name":  "m602",
+        "label":  "Marker 602, 2 miles above Waupeton, IA",
+        "mile":  602
+    },
+    {
+        "name":  "m601",
+        "label":  "Marker 601, 1 mile above Waupeton, IA",
+        "mile":  601
+    },
+    {
+        "name":  "m600",
+        "label":  "Marker 600, by Waupeton, IA",
+        "mile":  600
+    },
+    {
+        "name":  "m599",
+        "label":  "Marker 599, 1 mile below Waupeton, IA",
+        "mile":  599
+    },
+    {
+        "name":  "m598",
+        "label":  "Marker 598, 2 miles below Waupeton, IA",
+        "mile":  598
+    },
+    {
+        "name":  "m597",
+        "label":  "Marker 597, 3 miles below Waupeton, IA",
+        "mile":  597
+    },
+    {
+        "name":  "m596",
+        "label":  "Marker 596, Finley\u0027s Landing Park",
+        "mile":  596
+    },
+    {
+        "name":  "m595",
+        "label":  "Marker 595, 12 miles above Lock 11",
+        "mile":  595
+    },
+    {
+        "name":  "m594",
+        "label":  "Marker 594, 11 miles above Lock 11",
+        "mile":  594
+    },
+    {
+        "name":  "m593",
+        "label":  "Marker 593, 10 miles above Lock 11",
+        "mile":  593
+    },
+    {
+        "name":  "m592",
+        "label":  "Marker 592, by Potosi Point Rec Area",
+        "mile":  592
+    },
+    {
+        "name":  "m591",
+        "label":  "Marker 591, 8 miles above Lock 11",
+        "mile":  591
+    },
+    {
+        "name":  "m590",
+        "label":  "Marker 590, by Grant River Rec Area",
+        "mile":  590
+    },
+    {
+        "name":  "m589",
+        "label":  "Marker 589, by Mud Lake Park",
+        "mile":  589
+    },
+    {
+        "name":  "m588",
+        "label":  "Marker 588, near Dickeyville, WI",
+        "mile":  588
+    },
+    {
+        "name":  "m587",
+        "label":  "Marker 587, 4 miles above Lock 11",
+        "mile":  587
+    },
+    {
+        "name":  "m586",
+        "label":  "Marker 586, 3 miles above Lock 11",
+        "mile":  586
+    },
+    {
+        "name":  "m585",
+        "label":  "Marker 585, 2 miles above Lock 11",
+        "mile":  585
+    },
+    {
+        "name":  "m584",
+        "label":  "Marker 584, 1 mile above Lock 11",
+        "mile":  584
+    },
+    {
+        "name":  "mlock11",
+        "label":  "at Lock 11, Dubuque",
+        "mile":  583
+    },
+    {
+        "name":  "m583",
+        "label":  "Marker 583, just above Lock 11",
+        "mile":  583
+    },
+    {
+        "name":  "m582",
+        "label":  "Marker 582, 1 mile below Lock 11",
+        "mile":  582
+    },
+    {
+        "name":  "m581",
+        "label":  "Marker 581, downtown Dubuque, IA",
+        "mile":  581
+    },
+    {
+        "name":  "mus20bridge",
+        "label":  "at US 20 bridge, Dubuque",
+        "mile":  581
+    },
+    {
+        "name":  "mdubuquerrdrawbridge",
+        "label":  "at Dubuque RR drawbridge",
+        "mile":  580
+    },
+    {
+        "name":  "m580",
+        "label":  "Marker 580, Dubuque RR Drawbridge",
+        "mile":  580
+    },
+    {
+        "name":  "mus61bridge",
+        "label":  "at US 61 bridge, Dubuque",
+        "mile":  579
+    },
+    {
+        "name":  "m579",
+        "label":  "Marker 579, by US 61 bridge",
+        "mile":  579
+    },
+    {
+        "name":  "m578",
+        "label":  "Marker 578, 1 mile below US 61 bridge",
+        "mile":  578
+    },
+    {
+        "name":  "m577",
+        "label":  "Marker 577, 2 miles below US 61 bridge",
+        "mile":  577
+    },
+    {
+        "name":  "m576",
+        "label":  "Marker 576, 3 miles below US 61 bridge",
+        "mile":  576
+    },
+    {
+        "name":  "m575",
+        "label":  "Marker 575, 4 miles below US 61 bridge",
+        "mile":  575
+    },
+    {
+        "name":  "m574",
+        "label":  "Marker 574, 5 miles below US 61 bridge",
+        "mile":  574
+    },
+    {
+        "name":  "m573",
+        "label":  "Marker 573, 6 miles below US 61 bridge",
+        "mile":  573
+    },
+    {
+        "name":  "m572",
+        "label":  "Marker 572, 7 miles below US 61 bridge",
+        "mile":  572
+    },
+    {
+        "name":  "m571",
+        "label":  "Marker 571, 8 miles below US 61 bridge",
+        "mile":  571
+    },
+    {
+        "name":  "m570",
+        "label":  "Marker 570, 9 miles below US 61 bridge",
+        "mile":  570
+    },
+    {
+        "name":  "m569",
+        "label":  "Marker 569, 10 miles below US 61 bridge",
+        "mile":  569
+    },
+    {
+        "name":  "m568",
+        "label":  "Marker 568, 11 miles above lock 12",
+        "mile":  568
+    },
+    {
+        "name":  "m567",
+        "label":  "Marker 567, 10 miles above lock 12",
+        "mile":  567
+    },
+    {
+        "name":  "m566",
+        "label":  "Marker 566, 9 miles above lock 12",
+        "mile":  566
+    },
+    {
+        "name":  "m565",
+        "label":  "Marker 565, 8 miles above lock 12",
+        "mile":  565
+    },
+    {
+        "name":  "m564",
+        "label":  "Marker 564, 7 miles above lock 12",
+        "mile":  564
+    },
+    {
+        "name":  "m563",
+        "label":  "Marker 563, 6 miles above lock 12",
+        "mile":  563
+    },
+    {
+        "name":  "m562",
+        "label":  "Marker 562, 5 miles above lock 12",
+        "mile":  562
+    },
+    {
+        "name":  "m561",
+        "label":  "Marker 561, 4 miles above lock 12",
+        "mile":  561
+    },
+    {
+        "name":  "m560",
+        "label":  "Marker 560, 3 miles above lock 12",
+        "mile":  560
+    },
+    {
+        "name":  "m559",
+        "label":  "Marker 559, 2 miles above lock 12",
+        "mile":  559
+    },
+    {
+        "name":  "m558",
+        "label":  "Marker 558, 1 mile above lock 12",
+        "mile":  558
+    },
+    {
+        "name":  "m557",
+        "label":  "Marker 557 just above lock 12 in Bellevue",
+        "mile":  557
+    },
+    {
+        "name":  "m556",
+        "label":  "Marker 556 just below lock 12 in Bellevue",
+        "mile":  556
+    },
+    {
+        "name":  "mlock12",
+        "label":  "at Lock 12, Bellevue",
+        "mile":  556
+    },
+    {
+        "name":  "m555",
+        "label":  "Marker 555, 1 mile below Bellevue",
+        "mile":  555
+    },
+    {
+        "name":  "m554",
+        "label":  "Marker 554, 2 miles below Bellevue",
+        "mile":  554
+    },
+    {
+        "name":  "m553",
+        "label":  "Marker 553, 3 miles below Bellevue",
+        "mile":  553
+    },
+    {
+        "name":  "m552",
+        "label":  "Marker 552, 4 miles below Bellevue",
+        "mile":  552
+    },
+    {
+        "name":  "m551",
+        "label":  "Marker 551, 5 miles below Bellevue",
+        "mile":  551
+    },
+    {
+        "name":  "m550",
+        "label":  "Marker 550, 6 miles below Bellevue",
+        "mile":  550
+    },
+    {
+        "name":  "m549",
+        "label":  "Marker 549, a half mile above the Maquoketa River",
+        "mile":  549
+    },
+    {
+        "name":  "m548",
+        "label":  "Marker 548 by the mouth of the Maquoketa River",
+        "mile":  548
+    },
+    {
+        "name":  "m547",
+        "label":  "Marker 547 by Green Island, Iowa",
+        "mile":  547
+    },
+    {
+        "name":  "m546",
+        "label":  "Marker 546 by TLC Rail Services",
+        "mile":  546
+    },
+    {
+        "name":  "m545",
+        "label":  "Marker 545 by Ka-Ching Global Sourcing",
+        "mile":  545
+    },
+    {
+        "name":  "m544",
+        "label":  "Marker 544, 1 mile below Ka-Ching Global Sourcing",
+        "mile":  544
+    },
+    {
+        "name":  "m543",
+        "label":  "Marker 543 by Palisades Golf Course",
+        "mile":  543
+    },
+    {
+        "name":  "m542",
+        "label":  "Marker 542 7 miles above Sabula drawbridge",
+        "mile":  542
+    },
+    {
+        "name":  "m541",
+        "label":  "Marker 541 by Palisades state park campground",
+        "mile":  541
+    },
+    {
+        "name":  "m540",
+        "label":  "Marker 540 5 miles above Sabula drawbridge",
+        "mile":  540
+    },
+    {
+        "name":  "m539",
+        "label":  "Marker 539 by Palisades state park lookout",
+        "mile":  539
+    },
+    {
+        "name":  "m538",
+        "label":  "Marker 538 3 miles above Sabula drawbridge",
+        "mile":  538
+    },
+    {
+        "name":  "m537",
+        "label":  "at Savanna, IL 2 miles above Sabula drawbridge",
+        "mile":  537
+    },
+    {
+        "name":  "m536",
+        "label":  "Marker 536 1 mile above Sabula drawbridge",
+        "mile":  536
+    },
+    {
+        "name":  "m535",
+        "label":  "Marker 535 Sabula drawbridge",
+        "mile":  535
+    },
+    {
+        "name":  "msabula",
+        "label":  "In Island City Harbor at Sabula",
+        "mile":  535
+    },
+    {
+        "name":  "m534",
+        "label":  "Marker 534 1 mile below Sabula drawbridge",
+        "mile":  534
+    },
+    {
+        "name":  "m533",
+        "label":  "Mile 533, 10.5 abv Lock 13, 2 blw Sabula drawbridge",
+        "mile":  533
+    },
+    {
+        "name":  "m532",
+        "label":  "Mile 532, 9.5 abv Lock 13, 3 blw Sabula drawbridge",
+        "mile":  532
+    },
+    {
+        "name":  "m531",
+        "label":  "Marker 531 8.5 miles above Lock 13",
+        "mile":  531
+    },
+    {
+        "name":  "m530",
+        "label":  "Marker 530 7.5 miles above Lock 13",
+        "mile":  530
+    },
+    {
+        "name":  "m529",
+        "label":  "Marker 529 6.5 miles above Lock 13",
+        "mile":  529
+    },
+    {
+        "name":  "m528",
+        "label":  "Marker 528 5.5 miles above Lock 13",
+        "mile":  528
+    },
+    {
+        "name":  "m527",
+        "label":  "Marker 527 4.5 miles above Lock 13",
+        "mile":  527
+    },
+    {
+        "name":  "m526",
+        "label":  "Marker 526 3.5 miles above Lock 13",
+        "mile":  526
+    },
+    {
+        "name":  "malpha",
+        "label":  "3 miles N of Lock 13",
+        "mile":  525
+    },
+    {
+        "name":  "m525",
+        "label":  "Marker 525 2.5 miles above Lock 13",
+        "mile":  525
+    },
+    {
+        "name":  "m524",
+        "label":  "Marker 524 1.5 miles above Lock 13",
+        "mile":  524
+    },
+    {
+        "name":  "m523",
+        "label":  "Marker 523 half mile above Lock 13",
+        "mile":  523
+    },
+    {
+        "name":  "m522",
+        "label":  "Marker 522 half mile below Lock 13",
+        "mile":  522
+    },
+    {
+        "name":  "mbravo",
+        "label":  "at Lock 13, Fulton",
+        "mile":  522
+    },
+    {
+        "name":  "m521",
+        "label":  "Marker 521 1 mile above Clinton\u0027s North bridge",
+        "mile":  521
+    },
+    {
+        "name":  "m520",
+        "label":  "Marker 520, Clinton\u0027s North bridge",
+        "mile":  520
+    },
+    {
+        "name":  "m519",
+        "label":  "Marker 519 near Clinton Marina",
+        "mile":  519
+    },
+    {
+        "name":  "mjoyce_slough_clinton",
+        "label":  "at Joyce Slough in Clinton",
+        "mile":  519
+    },
+    {
+        "name":  "mcharlie",
+        "label":  "at RR drawbridge, Clinton",
+        "mile":  518
+    },
+    {
+        "name":  "m518",
+        "label":  "Marker 518, Clinton drawbridge",
+        "mile":  518
+    },
+    {
+        "name":  "m517",
+        "label":  "Marker 517 1 mile below Clinton drawbridge",
+        "mile":  517
+    },
+    {
+        "name":  "mbeaver",
+        "label":  "In Beaver Slough, Clinton\u0027s industrial district",
+        "mile":  517
+    },
+    {
+        "name":  "m516",
+        "label":  "Marker 516 2 miles below Clinton drawbridge",
+        "mile":  516
+    },
+    {
+        "name":  "m515",
+        "label":  "M-515 by Vans Landing 3 miles below Clinton drawbridge",
+        "mile":  515
+    },
+    {
+        "name":  "mdelta",
+        "label":  "3 miles S of RR drawbridge",
+        "mile":  515
+    },
+    {
+        "name":  "m514",
+        "label":  "M-514 Albany, IL 4 miles below Clinton drawbridge",
+        "mile":  514
+    },
+    {
+        "name":  "m513",
+        "label":  "M-513 Albany, IL 5 miles below Clinton drawbridge",
+        "mile":  513
+    },
+    {
+        "name":  "m512",
+        "label":  "M-512 by Camanche marina 6 miles below Clinton drawbridge",
+        "mile":  512
+    },
+    {
+        "name":  "mcamanche",
+        "label":  "In Camanche Harbor",
+        "mile":  512
+    },
+    {
+        "name":  "m511",
+        "label":  "Marker 511 by Camanche 7 miles below Clinton drawbridge",
+        "mile":  511
+    },
+    {
+        "name":  "m510",
+        "label":  "Mile marker 510 8 miles below Clinton drawbridge",
+        "mile":  510
+    },
+    {
+        "name":  "malbany",
+        "label":  "at Albany sandpit backwaters",
+        "mile":  510
+    },
+    {
+        "name":  "m509",
+        "label":  "Marker 509 by 3M plant 9 miles below Clinton drawbridge",
+        "mile":  509
+    },
+    {
+        "name":  "m508",
+        "label":  "Marker 508 1 mile above QC nuke plant",
+        "mile":  508
+    },
+    {
+        "name":  "m507",
+        "label":  "Marker 507 by QC nuke plant",
+        "mile":  507
+    },
+    {
+        "name":  "m506",
+        "label":  "Marker 506 by QC nuke plant",
+        "mile":  506
+    },
+    {
+        "name":  "m505",
+        "label":  "Marker 505 1 mile below QC nuke plant",
+        "mile":  505
+    },
+    {
+        "name":  "m504",
+        "label":  "Marker 504 by Cordova, IL",
+        "mile":  504
+    },
+    {
+        "name":  "m503",
+        "label":  "Marker 503 by Princeton, IA",
+        "mile":  503
+    },
+    {
+        "name":  "m502",
+        "label":  "Marker 502 by Princeton, IA",
+        "mile":  502
+    },
+    {
+        "name":  "m501",
+        "label":  "Marker 501 1 mile below Princeton, IA",
+        "mile":  501
+    },
+    {
+        "name":  "m500",
+        "label":  "Marker 500 6.5 miles above Lock 14",
+        "mile":  500
+    },
+    {
+        "name":  "m499",
+        "label":  "Marker 499 5.5 miles above Lock 14",
+        "mile":  499
+    },
+    {
+        "name":  "m498",
+        "label":  "Marker 498 4.5 miles above Lock 14",
+        "mile":  498
+    },
+    {
+        "name":  "m497",
+        "label":  "Marker 497 3.5 miles above Lock 14",
+        "mile":  497
+    },
+    {
+        "name":  "m496",
+        "label":  "Marker 496 2.5 miles above Lock 14",
+        "mile":  496
+    },
+    {
+        "name":  "mecho",
+        "label":  "at the I-80 bridge, LeClaire",
+        "mile":  495
+    },
+    {
+        "name":  "m495",
+        "label":  "Marker 495 1.5 miles above Lock 14",
+        "mile":  495
+    },
+    {
+        "name":  "mleclaire_slough",
+        "label":  "in LeClaire Slough by Lock 14",
+        "mile":  494
+    },
+    {
+        "name":  "m494",
+        "label":  "Marker 494 half mile above Lock 14",
+        "mile":  494
+    },
+    {
+        "name":  "mfoxtrot",
+        "label":  "at Lock 14, Princeton",
+        "mile":  493
+    },
+    {
+        "name":  "m493",
+        "label":  "Marker 493 half mile below Lock 14",
+        "mile":  493
+    },
+    {
+        "name":  "m492",
+        "label":  "M-492 Hampton, IL 1.5 miles below Lock 14",
+        "mile":  492
+    },
+    {
+        "name":  "m491",
+        "label":  "Marker 491 2.5 miles below Lock 14",
+        "mile":  491
+    },
+    {
+        "name":  "m490",
+        "label":  "Marker 490 3.5 miles below Lock 14",
+        "mile":  490
+    },
+    {
+        "name":  "m489",
+        "label":  "M-489 by Arconic plant 4.5 miles below Lock 14",
+        "mile":  489
+    },
+    {
+        "name":  "m488",
+        "label":  "M-488 Bettendorf 5.5 miles below Lock 14",
+        "mile":  488
+    },
+    {
+        "name":  "m487",
+        "label":  "M-487 Bettendorf 6.5 miles below Lock 14",
+        "mile":  487
+    },
+    {
+        "name":  "m486",
+        "label":  "M-486 by I-74 bridge Bettendorf",
+        "mile":  486
+    },
+    {
+        "name":  "m485",
+        "label":  "M-485 below I-74 bridge",
+        "mile":  485
+    },
+    {
+        "name":  "m484",
+        "label":  "M-484 by Lindsay Park Yacht Club",
+        "mile":  484
+    },
+    {
+        "name":  "m483",
+        "label":  "M-483 <1 mi above Lock 15",
+        "mile":  483
+    },
+    {
+        "name":  "mgolf",
+        "label":  "at Lock 15, Davenport",
+        "mile":  482
+    },
+    {
+        "name":  "m482",
+        "label":  "M-482 between Lock 15 & Centennial Bridge",
+        "mile":  482
+    },
+    {
+        "name":  "m481",
+        "label":  "M-481 near the Nestle-Purina plant",
+        "mile":  481
+    },
+    {
+        "name":  "m480",
+        "label":  "M-480 by Credit Island Lodge",
+        "mile":  480
+    },
+
+    {
+        "name":  "m479",
+        "label":  "M-479 by the Rock River junction",
+        "mile":  479
+    },
+
+    {
+        "name":  "mhotel",
+        "label":  "at I-280 bridge, Davenport",
+        "mile":  478
+    },
+    {
+        "name":  "m478",
+        "label":  "M-478 near the I-280 bridge",
+        "mile":  478
+    },
+    {
+        "name":  "m477",
+        "label":  "M-477 by Horse Island",
+        "mile":  477
+    },
+    {
+        "name":  "m476",
+        "label":  "M-476 by Harvest States Co-op",
+        "mile":  476
+    },
+    {
+        "name":  "m475",
+        "label":  "M-475 by Linwood Mining",
+        "mile":  475
+    },
+    {
+        "name":  "m474",
+        "label":  "M-474, 4 mi below the I-280 bridge",
+        "mile":  474
+    },
+    {
+        "name":  "m473",
+        "label":  "M-473 in Buffalo, Iowa",
+        "mile":  473
+    },
+    {
+        "name":  "m472",
+        "label":  "M-472 in Buffalo, Iowa",
+        "mile":  472
+    },
+    {
+        "name":  "m471",
+        "label":  "M-471 1 mi below Buffalo, Iowa",
+        "mile":  471
+    },
+    {
+        "name":  "m470",
+        "label":  "M-470 2 mi below Buffalo, Iowa",
+        "mile":  470
+    },
+    {
+        "name":  "m469",
+        "label":  "M-469 by the Cargill Salt dock",
+        "mile":  469
+    },
+    {
+        "name":  "m468",
+        "label":  "M-468 by Montpelier, Iowa",
+        "mile":  468
+    },
+    {
+        "name":  "m467",
+        "label":  "M-467, 1 mi below Monpelier, Iowa",
+        "mile":  467
+    },
+    {
+        "name":  "m466",
+        "label":  "M-466, 2 mi below Monpelier, Iowa",
+        "mile":  466
+    },
+    {
+        "name":  "m465",
+        "label":  "M-465, 3 mi below Monpelier, Iowa",
+        "mile":  465
+    },
+    {
+        "name":  "m464",
+        "label":  "M-464 by Shady Creek Rec Area",
+        "mile":  464
+    },
+    {
+        "name":  "m463",
+        "label":  "M-463 at Fairport, Iowa",
+        "mile":  463
+    },
+    {
+        "name":  "m462",
+        "label":  "M-462 5 miles above Lock 16",
+        "mile":  462
+    },
+    {
+        "name":  "m461",
+        "label":  "M-461 4 miles above Lock 16",
+        "mile":  461
+    },
+    {
+        "name":  "m460",
+        "label":  "M-460 3 miles above Lock 16",
+        "mile":  460
+    },
+    {
+        "name":  "m459",
+        "label":  "M-459 2 miles above Lock 16",
+        "mile":  459
+    },
+    {
+        "name":  "m458",
+        "label":  "M-458 1 mile above Lock 16",
+        "mile":  458
+    },
+    {
+        "name":  "mindia",
+        "label":  "at lock 16, Muscatine",
+        "mile":  457
+    },
+    {
+        "name":  "m457",
+        "label":  "M-457 by Lock 16 Muscatine",
+        "mile":  457
+    },
+    {
+        "name":  "m456",
+        "label":  "M-456 by the Muscatine highway bridge",
+        "mile":  456
+    },
+    {
+        "name":  "m455",
+        "label":  "M-455 by the Muscatine watermelon sculpture",
+        "mile":  455
+    },
+    {
+        "name":  "m454",
+        "label":  "M-454 by the Muscatine Cargill",
+        "mile":  454
+    },
+    {
+        "name":  "m453",
+        "label":  "M-453 by Muscatine Power and Water",
+        "mile":  453
+    },
+    {
+        "name":  "m452",
+        "label":  "M-452 1 miles below Muscatine",
+        "mile":  452
+    },
+    {
+        "name":  "m451",
+        "label":  "M-451 2 miles below Muscatine",
+        "mile":  451
+    },
+    {
+        "name":  "m450",
+        "label":  "M-450 3 miles below Muscatine",
+        "mile":  450
+    },
+    {
+        "name":  "m449",
+        "label":  "M-449 4 miles below Muscatine",
+        "mile":  449
+    },
+    {
+        "name":  "m448",
+        "label":  "M-448 5 miles below Muscatine",
+        "mile":  448
+    },
+    {
+        "name":  "m447",
+        "label":  "M-447 6 miles below Muscatine",
+        "mile":  447
+    },
+    {
+        "name":  "m446",
+        "label":  "M-446 7miles below Muscatine",
+        "mile":  446
+    },
+    {
+        "name":  "m445",
+        "label":  "M-445 8 miles below Muscatine",
+        "mile":  445
+    },
+    {
+        "name":  "m444",
+        "label":  "M-444 9 miles below Muscatine",
+        "mile":  444
+    },
+    {
+        "name":  "m443",
+        "label":  "M-443 10 miles below Muscatine",
+        "mile":  443
+    },
+    {
+        "name":  "m442",
+        "label":  "M-442 10 miles above New Boston",
+        "mile":  442
+    },
+    {
+        "name":  "m441",
+        "label":  "M-441 9 miles above New Boston",
+        "mile":  441
+    },
+    {
+        "name":  "m440",
+        "label":  "M-440 8 miles above New Boston",
+        "mile":  440
+    },
+    {
+        "name":  "m439",
+        "label":  "M-439 by Port Louisa Refuge",
+        "mile":  439
+    },
+    {
+        "name":  "m438",
+        "label":  "M-438 6 miles above New Boston",
+        "mile":  438
+    },
+    {
+        "name":  "mjuliet",
+        "label":  "at Lock 17, New Boston",
+        "mile":  437
+    },
+    {
+        "name":  "m437",
+        "label":  "M-437 near Lake Odessa",
+        "mile":  437
+    },
+    {
+        "name":  "m436",
+        "label":  "M-436 by Sand Run Access",
+        "mile":  436
+    },
+    {
+        "name":  "m435",
+        "label":  "M-435 by Toolesboro mounds",
+        "mile":  435
+    },
+    {
+        "name":  "m434",
+        "label":  "M-434 2 miles above New Boston",
+        "mile":  434
+    },
+    {
+        "name":  "m433",
+        "label":  "M-433 1 mile above New Boston",
+        "mile":  433
+    },
+    {
+        "name":  "m432",
+        "label":  "M-432 at New Boston Illinois",
+        "mile":  432
+    },
+    {
+        "name":  "m431",
+        "label":  "M-431 1 mile below New Boston",
+        "mile":  431
+    },
+    {
+        "name":  "m430",
+        "label":  "M-430 2 miles below New Boston",
+        "mile":  430
+    },
+    {
+        "name":  "m429",
+        "label":  "M-429 by Mark Twain Refuge",
+        "mile":  429
+    },
+    {
+        "name":  "m428",
+        "label":  "M-428 1 mile above Keithburg",
+        "mile":  428
+    },
+    {
+        "name":  "m427",
+        "label":  "M-427 at Keithburg, Illinois",
+        "mile":  427
+    },
+    {
+        "name":  "m426",
+        "label":  "M-426 1 mile below Keithsburg",
+        "mile":  426
+    },
+    {
+        "name":  "m425",
+        "label":  "M-425 2 miles below Keithsburg",
+        "mile":  425
+    },
+    {
+        "name":  "m424",
+        "label":  "M-424 by Big River State Forest",
+        "mile":  424
+    },
+    {
+        "name":  "m423",
+        "label":  "M-423 7 miles above Oquawka",
+        "mile":  423
+    },
+    {
+        "name":  "m422",
+        "label":  "M-422 6 miles above Oquawka",
+        "mile":  422
+    },
+    {
+        "name":  "m421",
+        "label":  "M-421 5 miles above Oquawka",
+        "mile":  421
+    },
+    {
+        "name":  "m420",
+        "label":  "M-420 4 miles above Oquawka",
+        "mile":  420
+    },
+    {
+        "name":  "m419",
+        "label":  "M-419 3 miles above Oquawka",
+        "mile":  419
+    },
+    {
+        "name":  "m418",
+        "label":  "M-418 2 miles above Oquawka",
+        "mile":  418
+    },
+    {
+        "name":  "m417",
+        "label":  "M-417 by Delabar State Park",
+        "mile":  417
+    },
+    {
+        "name":  "m416",
+        "label":  "M-416 at Oquawka, Illinois",
+        "mile":  416
+    },
+    {
+        "name":  "m415",
+        "label":  "M-415 1 mile below Oquawaka",
+        "mile":  415
+    },
+    {
+        "name":  "m414",
+        "label":  "M-414 2 miles below Oquawka",
+        "mile":  414
+    },
+    {
+        "name":  "m413",
+        "label":  "M-413 2.5 miles above Lock 18",
+        "mile":  413
+    },
+    {
+        "name":  "m412",
+        "label":  "M-412 1.5 miles above Lock 18",
+        "mile":  412
+    },
+    {
+        "name":  "m411",
+        "label":  "M-411 half a mile above Lock 18",
+        "mile":  411
+    },
+    {
+        "name":  "mkilo",
+        "label":  "at Lock 18, Gladstone",
+        "mile":  410
+    },
+    {
+        "name":  "m410",
+        "label":  "M-410 half a mile below Lock 18",
+        "mile":  410
+    },
+    {
+        "name":  "m409",
+        "label":  "M-409 1.5 miles below Lock 18",
+        "mile":  409
+    },
+    {
+        "name":  "m408",
+        "label":  "M-408 2.5 miles below Lock 18",
+        "mile":  408
+    },
+    {
+        "name":  "m407",
+        "label":  "M-407 3 miles above Route 34 bridge",
+        "mile":  407
+    },
+    {
+        "name":  "m406",
+        "label":  "M-406 2 miles above Route 34 bridge",
+        "mile":  406
+    },
+    {
+        "name":  "m405",
+        "label":  "M-405 1 mile above Route 34 bridge",
+        "mile":  405
+    },
+    {
+        "name":  "mlima",
+        "label":  "at US 34 bridge, Burlington",
+        "mile":  404
+    },
+    {
+        "name":  "m404",
+        "label":  "M-404 Burlington\u0027s Route 34 bridge",
+        "mile":  404
+    },
+    {
+        "name":  "m403",
+        "label":  "M-403 1 mile below Route 34 bridge",
+        "mile":  403
+    },
+    {
+        "name":  "m402",
+        "label":  "M-402 at Burlington, Iowa",
+        "mile":  402
+    },
+    {
+        "name":  "m401",
+        "label":  "M-401 1 mile below Burlington",
+        "mile":  401
+    },
+    {
+        "name":  "m400",
+        "label":  "M-400 2 miles below Burlington",
+        "mile":  400
+    },
+    {
+        "name":  "m399",
+        "label":  "M-399 3 miles below Burlington",
+        "mile":  399
+    },
+    {
+        "name":  "m398",
+        "label":  "M-398 4 miles below Burlington",
+        "mile":  398
+    },
+    {
+        "name":  "m397",
+        "label":  "M-397 5 miles below Burlington",
+        "mile":  397
+    },
+    {
+        "name":  "m396",
+        "label":  "M-396 1 mile above Lomax",
+        "mile":  396
+    },
+    {
+        "name":  "m395",
+        "label":  "M-395 at Lomax, Illinois",
+        "mile":  395
+    },
+    {
+        "name":  "m394",
+        "label":  "M-394 1 mile below Lomax",
+        "mile":  394
+    },
+    {
+        "name":  "m393",
+        "label":  "M-393 3 miles above Dallas City",
+        "mile":  393
+    },
+    {
+        "name":  "m392",
+        "label":  "M-392 2 miles above Dallas City",
+        "mile":  392
+    },
+    {
+        "name":  "m391",
+        "label":  "M-391 1 mile above Dallas City",
+        "mile":  391
+    },
+    {
+        "name":  "m390",
+        "label":  "M-390 at Dallas City, Illinois",
+        "mile":  390
+    },
+    {
+        "name":  "m389",
+        "label":  "M-389 1 mile below Dallas City",
+        "mile":  389
+    },
+    {
+        "name":  "m388",
+        "label":  "M-388 4 miles above Ft. Madison",
+        "mile":  388
+    },
+    {
+        "name":  "m387",
+        "label":  "M-387 3 miles above Ft. Madison",
+        "mile":  387
+    },
+    {
+        "name":  "m386",
+        "label":  "M-386 2 miles above Ft. Madison",
+        "mile":  386
+    },
+    {
+        "name":  "m385",
+        "label":  "M-385 1 mile above Ft. Madison bridge",
+        "mile":  385
+    },
+    {
+        "name":  "m384",
+        "label":  "M-384 the Ft. Madison draw bridge",
+        "mile":  384
+    },
+    {
+        "name":  "mmike",
+        "label":  "at Fort Madison drawbridge",
+        "mile":  383
+    },
+    {
+        "name":  "m383",
+        "label":  "M-383 1 mile below Ft. Madison bridge",
+        "mile":  383
+    },
+    {
+        "name":  "m382",
+        "label":  "M-382 at Fort Madison, Iowa",
+        "mile":  382
+    },
+    {
+        "name":  "m381",
+        "label":  "M-381 by Fort Madison rail yard",
+        "mile":  381
+    },
+    {
+        "name":  "m380",
+        "label":  "M-380 1 mile below Fort Madison",
+        "mile":  380
+    },
+    {
+        "name":  "m379",
+        "label":  "M-379 2 miles below Fort Madison",
+        "mile":  379
+    },
+    {
+        "name":  "m378",
+        "label":  "M-378 2 miles above Nauvoo",
+        "mile":  378
+    },
+    {
+        "name":  "m377",
+        "label":  "M-377 1 mile above Nauvoo",
+        "mile":  377
+    },
+    {
+        "name":  "m376",
+        "label":  "M-376 by Nauvoo\u0027s Consolidated Grain",
+        "mile":  376
+    },
+    {
+        "name":  "m375",
+        "label":  "M-375 at Nauvoo, Illinois",
+        "mile":  375
+    },
+    {
+        "name":  "m374",
+        "label":  "M-374 Montrose, Iowa",
+        "mile":  374
+    },
+    {
+        "name":  "m373",
+        "label":  "M-373 1 mile below Montrose",
+        "mile":  373
+    },
+    {
+        "name":  "m372",
+        "label":  "M-372 2 miles below Montrose",
+        "mile":  372
+    },
+    {
+        "name":  "m371",
+        "label":  "M-371 by Galland, site of Iowa\u0027s first school",
+        "mile":  371
+    },
+    {
+        "name":  "m370",
+        "label":  "M-370 6 miles above Lock 19",
+        "mile":  370
+    },
+    {
+        "name":  "m369",
+        "label":  "M-369 by Sandusky, Iowa",
+        "mile":  369
+    },
+    {
+        "name":  "m368",
+        "label":  "M-368 4 miles above Lock 19",
+        "mile":  368
+    },
+    {
+        "name":  "m367",
+        "label":  "M-367 3 miles above Lock 19",
+        "mile":  367
+    },
+    {
+        "name":  "m366",
+        "label":  "M-366 by the Keokuk Yacht Club",
+        "mile":  366
+    },
+    {
+        "name":  "m365",
+        "label":  "M-365 1 mile above Lock 19",
+        "mile":  365
+    },
+    {
+        "name":  "m364",
+        "label":  "M-364 Lock 19 at Keokuk",
+        "mile":  364
+    },
+    {
+        "name":  "mnovember",
+        "label":  "at Lock 19, Keokuk",
+        "mile":  364
+    },
+    {
+        "name":  "m363",
+        "label":  "M-363 1 mile below Lock 19",
+        "mile":  363
+    },
+    {
+        "name":  "m362",
+        "label":  "M-362 by the Keokuk fuel dock",
+        "mile":  362
+    },
+    {
+        "name":  "m361",
+        "label":  "M-361 Des Moines River confluence",
+        "mile":  361
+    },
+    {
+        "name":  "m360",
+        "label":  "M-360 Warsaw, Illinois",
+        "mile":  360
+    }
+]

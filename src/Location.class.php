@@ -463,10 +463,10 @@ class Location {
             $isInside = $this->isInsidePoly($this->point, $uppolys[$wpName]);
             if($isInside) {
                 if($this->isNewWaypoint($wpName, false)) {
-                    $wsConcat = "liveMarker".ucfirst($wpName)."WasReached";
-                    $tsConcat = "liveMarker".ucfirst($wpName)."TS";
-                    $this->live->$wsConcat = true;
-                    $this->live->$tsConcat = time();
+                    // $wsConcat = "liveMarker".ucfirst($wpName)."WasReached";
+                    // $tsConcat = "liveMarker".ucfirst($wpName)."TS";
+                    // $this->live->$wsConcat = true;
+                    // $this->live->$tsConcat = time();
                     //Convert to event code and trigger
                     $type  = strpos($this->live->liveVessel->vesselType, "assenger") ? "p" : "a";
                     $event = $wpName."u".$type;
@@ -483,16 +483,16 @@ class Location {
             $isInside = $this->isInsidePoly($this->point, $dnpolys[$wpName]);
             if($isInside) {
                 if($this->isNewWaypoint($wpName, false)) {
-                    $wsConcat = "liveMarker".ucfirst($wpName)."WasReached";
-                    $tsConcat = "liveMarker".ucfirst($wpName)."TS";
-                    $this->live->$wsConcat = true;
-                    $this->live->$tsConcat = time();
+                    // $wsConcat = "liveMarker".ucfirst($wpName)."WasReached";
+                    // $tsConcat = "liveMarker".ucfirst($wpName)."TS";
+                    // $this->live->$wsConcat = true;
+                    // $this->live->$tsConcat = time();
                     //Convert to event code and trigger
                     $type  = strpos($this->live->liveVessel->vesselType, "assenger") ? "p" : "a";
                     $event = $wpName."d".$type;
                     //Test that event is new to avoid duplicates
                     if($this->isNewEvent($event, $suppressTrigger)) {
-                        flog("\33[42m      ...$wpName waypoint was reached by ".$this->live->liveName." traveling Upriver.\033[0m\n\n");
+                        flog("\33[42m      ...$wpName waypoint was reached by ".$this->live->liveName." traveling Downriver.\033[0m\n\n");
                         $this->live->PlotDaemon->AlertsModel->triggerEvent($event, $this->live);
                     }
                 }

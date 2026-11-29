@@ -25,23 +25,23 @@ class LiveScan {
   public $liveSegment = null;
   public $liveRegion  = null;
   public $liveMile = null;
-  public $liveMarkerAlphaWasReached = FALSE;
-  public $liveMarkerAlphaTS = null;
-  public $liveMarkerBravoWasReached = FALSE;
-  public $liveMarkerBravoTS = null;
-  public $liveMarkerCharlieWasReached = FALSE;
-  public $liveMarkerCharlieTS = null;
-  public $liveMarkerDeltaWasReached = FALSE;
-  public $liveMarkerDeltaTS = null;
-  //Added 4 more waypoints for QC site
-  public $liveMarkerEchoWasReached = FALSE;
-  public $liveMarkerEchoTS = null;
-  public $liveMarkerFoxtrotWasReached = FALSE;
-  public $liveMarkerFoxtrotTS = null;
-  public $liveMarkerGolfWasReached = FALSE;
-  public $liveMarkerGolfTS = null;
-  public $liveMarkerHotelWasReached = FALSE;
-  public $liveMarkerHotelTS = null;
+  // public $liveMarkerAlphaWasReached = FALSE;
+  // public $liveMarkerAlphaTS = null;
+  // public $liveMarkerBravoWasReached = FALSE;
+  // public $liveMarkerBravoTS = null;
+  // public $liveMarkerCharlieWasReached = FALSE;
+  // public $liveMarkerCharlieTS = null;
+  // public $liveMarkerDeltaWasReached = FALSE;
+  // public $liveMarkerDeltaTS = null;
+  // //Added 4 more waypoints for QC site
+  // public $liveMarkerEchoWasReached = FALSE;
+  // public $liveMarkerEchoTS = null;
+  // public $liveMarkerFoxtrotWasReached = FALSE;
+  // public $liveMarkerFoxtrotTS = null;
+  // public $liveMarkerGolfWasReached = FALSE;
+  // public $liveMarkerGolfTS = null;
+  // public $liveMarkerHotelWasReached = FALSE;
+  // public $liveMarkerHotelTS = null;
 
   public $inCameraRange = FALSE;
   //Valid cameras: 'CabinDR', 'CabinUR', 'HistoricalSoc', 'SawmillLeft','SawmillCenter','SawmillRight', 'PortByron'

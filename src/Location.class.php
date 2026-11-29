@@ -411,6 +411,11 @@ class Location {
 
 
   public function determineWaypoint($suppressTrigger) {
+    //Reject local vessels
+    if($this->live->liveIsLocal) {
+      flog("        ...skipping waypoint detection for local vessel ".$this->live->liveName."\n");
+      return;
+    }
     $order = ["lock10", "lock11", "us61bridge", "dubuquerrdrawbridge", "lock12", "alpha", "bravo", "charlie", "delta", "echo", "foxtrot", "golf", "hotel", "india", "juliet", "lima", "mike", "november"];
     
     $uppolys = [

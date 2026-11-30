@@ -43,7 +43,15 @@ class AlertsModel extends Firestore {
   //     }  
   // }
 
-
+  public function getAlertsAll() {
+      $url = $this->apiUrl."/waypointalerts/any";
+      $responseMongo = grab_page($url);
+      if($responseMongo) {
+          return $responseMongo;
+      } else {
+          return false;
+      }
+  }
 
   // public function setAlertsAll($data, $region='clinton') {
   //   switch($region) {
@@ -66,6 +74,17 @@ class AlertsModel extends Firestore {
   //         return false;
   //     }
   // }
+
+  public function getAlertsPassenger() {
+      $url = $this->apiUrl."/waypointalerts/passenger";
+      $responseMongo = grab_page($url);
+      if($responseMongo) {
+          return $responseMongo;
+      } else {
+          return false;
+      }
+  }
+
 
   // public function setAlertsPassenger($data, $region='clinton') {
   //   switch($region) {

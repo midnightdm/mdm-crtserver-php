@@ -366,27 +366,6 @@ class LiveScan {
     $data['imageUrl']   = $this->liveVessel->vesselImageUrl;
     $data['type']       = $this->liveVessel->vesselType;
     $data['vesselWatchOn'] = $this->liveVessel->vesselWatchOn;
-    
-    //Clinton Waypoints
-    $data['liveMarkerAlphaWasReached'] = $this->liveMarkerAlphaWasReached;
-    $data['liveMarkerAlphaTS'] = $this->liveMarkerAlphaTS;
-    $data['liveMarkerBravoWasReached'] = $this->liveMarkerBravoWasReached;
-    $data['liveMarkerBravoTS'] = $this->liveMarkerBravoTS;
-    $data['liveMarkerCharlieWasReached'] = $this->liveMarkerCharlieWasReached;
-    $data['liveMarkerCharlieTS'] = $this->liveMarkerCharlieTS;
-    $data['liveMarkerDeltaWasReached'] = $this->liveMarkerDeltaWasReached;
-    $data['liveMarkerDeltaTS'] = $this->liveMarkerDeltaTS;
-    //QC Waypoints
-    $data['liveMarkerEchoWasReached'] = $this->liveMarkerEchoWasReached;
-    $data['liveMarkerEchoTS'] = $this->liveMarkerEchoTS;
-    $data['liveMarkerGolfWasReached'] = $this->liveMarkerGolfWasReached;
-    $data['liveMarkerGolfTS'] = $this->liveMarkerGolfTS;
-    $data['liveMarkerFoxtrotWasReached'] = $this->liveMarkerFoxtrotWasReached;
-    $data['liveMarkerFoxtrotTS'] = $this->liveMarkerFoxtrotTS;
-    $data['liveMarkerHotelWasReached'] = $this->liveMarkerHotelWasReached;
-    $data['liveMarkerHotelTS'] = $this->liveMarkerHotelTS;
-    $data['livePassageWasSaved'] = $this->livePassageWasSaved;
-
     $this->PlotDaemon->LiveScanModel->updateLiveScan($data);
   }
 

@@ -1032,46 +1032,27 @@ class PlotDaemon {
 
   protected function reloadSavedAlertsAll() {
     flog("CRTDaemon::reloadSavedAlertsAll()\n");
-    $allClinton =  $this->AlertsModel->getAlertsAll('clinton');
-    if($allClinton !== false && is_array($allClinton)) {
+    $all =  $this->AlertsModel->getAlertsAll();
+    if($all !== false && is_array($all)) {
       //Sort by Date decending
-      usort($allClinton, fn($a, $b) => $b['apubTS'] - $a['apubTS']);
+      usort($all, fn($a, $b) => $b['alertTS'] - $a['alertTS']);
       //Enforce queue limit of 20
-      $this->alertsAll = array_slice($allClinton, 0, 20); 
+      $this->alertsAll = array_slice($all, 0, 20); 
     } else {
-      flog( "\033[41m *  PlotDaemon::reloadSavedAlertsAll('clinton') failed to get data.  * \033[0m\r\n");
-    }
-    $allQC = $this->AlertsModel->getAlertsAll('qc');
-    if($allQC !== false && is_array($allQC)) {
-      //Sort by Date decending
-      usort($allQC, fn($a, $b) => $b['apubTS'] - $a['apubTS']);
-      //Enforce queue limit of 20
-      $this->alertsAllQC = array_slice($allQC, 0, 20); 
-    } else {
-      flog( "\033[41m *  PlotDaemon::reloadSavedAlertsAll('qc') failed to get data.  * \033[0m\r\n");
-    }
-           
+      flog( "\033[41m *  PlotDaemon::reloadSavedAlertsAll() failed to get data.  * \033[0m\r\n");
+    }           
   }
 
   protected function reloadSavedAlertsPassenger() {
     flog("CRTDaemon::reloadSavedAlertsPassenger()\n");
-    $passClinton =  $this->AlertsModel->getAlertsPassenger('clinton');
-    if($passClinton !== false && is_array($passClinton)) {
+    $pass =  $this->AlertsModel->getAlertsPassenger();
+    if($pass !== false && is_array($pass)) {
       //Sort by Date decending
-      usort($passClinton, fn($a, $b) => $b['apubTS'] - $a['apubTS']);
+      usort($pass, fn($a, $b) => $b['alertTS'] - $a['alertTS']);
       //Enfore queue limit of 20
-      $this->alertsPassenger = array_slice($passClinton, 0, 20);
+      $this->alertsPassenger = array_slice($pass, 0, 20);
     } else {
-      flog( "\033[41m *  PlotDaemon::reloadSavedAlertsPassenger('clinton') failed to get data.  * \033[0m\r\n");
-    }
-    $passQC =  $this->AlertsModel->getAlertsPassenger('qc');
-    if($passQC !== false && is_array($passQC)) {
-      //Sort by Date decending
-      usort($passQC, fn($a, $b) => $b['apubTS'] - $a['apubTS']);
-      //Enfore queue limit of 20
-      $this->alertsPassengerQC = array_slice($passQC, 0, 20);
-    } else {
-      flog( "\033[41m *  PlotDaemon::reloadSavedAlertsPassenger('qc') failed to get data.  * \033[0m\r\n");
+      flog( "\033[41m *  PlotDaemon::reloadSavedAlertsPassenger() failed to get data.  * \033[0m\r\n");
     }
   }
 

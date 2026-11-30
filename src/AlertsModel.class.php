@@ -46,8 +46,9 @@ class AlertsModel extends Firestore {
   public function getAlertsAll() {
       $url = $this->apiUrl."/waypointalerts/any";
       $responseMongo = grab_page($url);
-      if($responseMongo) {
-          return $responseMongo;
+      if($responseMongo['http_code'] == 200) {
+          $data = json_decode($responseMongo['body'], true);
+          return $data;
       } else {
           return false;
       }
@@ -78,8 +79,9 @@ class AlertsModel extends Firestore {
   public function getAlertsPassenger() {
       $url = $this->apiUrl."/waypointalerts/passenger";
       $responseMongo = grab_page($url);
-      if($responseMongo) {
-          return $responseMongo;
+      if($responseMongo['http_code'] == 200) {
+          $data = json_decode($responseMongo['body'], true);
+          return $data;
       } else {
           return false;
       }

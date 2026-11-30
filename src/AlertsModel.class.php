@@ -28,110 +28,110 @@ class AlertsModel extends Firestore {
       $this->cs = new CloudStorage('AlertsModel');
   }
 
-  public function getAlertsAll($region) {
-      flog("AlertsModel::getAlertsAll()\n");
-      switch($region) {
-        case "clinton": $collection = "Alertpublish"; break;
-        case "qc"     : $collection = "AlertpublishQC"; break;
-      }
-      $docRef = $this->db->collection($collection)->document('all');
-      $snapshot = $docRef->snapshot();
-      if($snapshot->exists()) {
-          return $snapshot->data();
-      } else {
-          return false;
-      }  
-  }
+  // public function getAlertsAll($region) {
+  //     flog("AlertsModel::getAlertsAll()\n");
+  //     switch($region) {
+  //       case "clinton": $collection = "Alertpublish"; break;
+  //       case "qc"     : $collection = "AlertpublishQC"; break;
+  //     }
+  //     $docRef = $this->db->collection($collection)->document('all');
+  //     $snapshot = $docRef->snapshot();
+  //     if($snapshot->exists()) {
+  //         return $snapshot->data();
+  //     } else {
+  //         return false;
+  //     }  
+  // }
 
 
 
-  public function setAlertsAll($data, $region='clinton') {
-    switch($region) {
-      case "clinton": $collection = "Alertpublish"; break;
-      case "qc"     : $collection = "AlertpublishQC"; break;
-    }
-      $this->db->collection($collection)->document('all')->set($data);
-  }
+  // public function setAlertsAll($data, $region='clinton') {
+  //   switch($region) {
+  //     case "clinton": $collection = "Alertpublish"; break;
+  //     case "qc"     : $collection = "AlertpublishQC"; break;
+  //   }
+  //     $this->db->collection($collection)->document('all')->set($data);
+  // }
 
-  public function getAlertsPassenger($region='clinton') {
-    switch($region) {
-      case "clinton": $collection = "Alertpublish"; break;
-      case "qc"     : $collection = "AlertpublishQC"; break;
-    }
-      $docRef = $this->db->collection($collection)->document('passenger');
-      $snapshot = $docRef->snapshot();
-      if($snapshot->exists()) {
-          return $snapshot->data();
-      } else {
-          return false;
-      }
-  }
+  // public function getAlertsPassenger($region='clinton') {
+  //   switch($region) {
+  //     case "clinton": $collection = "Alertpublish"; break;
+  //     case "qc"     : $collection = "AlertpublishQC"; break;
+  //   }
+  //     $docRef = $this->db->collection($collection)->document('passenger');
+  //     $snapshot = $docRef->snapshot();
+  //     if($snapshot->exists()) {
+  //         return $snapshot->data();
+  //     } else {
+  //         return false;
+  //     }
+  // }
 
-  public function setAlertsPassenger($data, $region='clinton') {
-    switch($region) {
-      case "clinton": $collection = "Alertpublish"; break;
-      case "qc"     : $collection = "AlertpublishQC"; break;
-    }
-    $this->db->collection($collection)->document('passenger')->set($data);
-  }
+  // public function setAlertsPassenger($data, $region='clinton') {
+  //   switch($region) {
+  //     case "clinton": $collection = "Alertpublish"; break;
+  //     case "qc"     : $collection = "AlertpublishQC"; break;
+  //   }
+  //   $this->db->collection($collection)->document('passenger')->set($data);
+  // }
 
-  public function voiceIsSet($file) {
-    flog("AlertsModel::voiceIsSet($file) --> ");
-    $docRef = $this->db->collection('Voice')->document($file); 
-    $snapshot = $docRef->snapshot();
-    $ret = $snapshot->exists();
-    flog($ret."\n");
-    return $ret;
-  }
+  // public function voiceIsSet($file) {
+  //   flog("AlertsModel::voiceIsSet($file) --> ");
+  //   $docRef = $this->db->collection('Voice')->document($file); 
+  //   $snapshot = $docRef->snapshot();
+  //   $ret = $snapshot->exists();
+  //   flog($ret."\n");
+  //   return $ret;
+  // }
 
-  public function setVoice($data) {
-    $this->db->collection('Voice')->document($data['id'])->set($data);
-  }
+  // public function setVoice($data) {
+  //   $this->db->collection('Voice')->document($data['id'])->set($data);
+  // }
 
-  public function checkForUserNotificationTestRequest() {
-    flog("      * checkForUserNotificationTestRequest() ");
-    $ref = $this->db->collection('user_devices');
-    $query = $ref->where("alertTestRequest", "==", true);  
-    $documents = $query->documents();
+  // public function checkForUserNotificationTestRequest() {
+  //   flog("      * checkForUserNotificationTestRequest() ");
+  //   $ref = $this->db->collection('user_devices');
+  //   $query = $ref->where("alertTestRequest", "==", true);  
+  //   $documents = $query->documents();
 
-    $count = 0;
-    foreach($documents as $document) {
-      if($document->exists()) {   
-        $count++;            
-        $user = $document->data();
-        $userID = $document->id();
+  //   $count = 0;
+  //   foreach($documents as $document) {
+  //     if($document->exists()) {   
+  //       $count++;            
+  //       $user = $document->data();
+  //       $userID = $document->id();
         
-        if($user['subscription']['is_enabled']) {
-          if($user['alertMethod']=='notification') {         
-              $this->pushTestNoticeTo($user);
-          } elseif($user['alertMethod']=='email') {
-              flog( "        pushTestEmailTo(".$user['alertDest']."\n");
-              $this->pushTestEmailTo($user, $event, $liveObj);
-          } elseif($user['alertMethod']=='sms') {
-              flog( "        pushTestSmsTo(".$user['alertDest']."\n");
-              $this->pushTestSmsTo($user);
-          }
+  //       if($user['subscription']['is_enabled']) {
+  //         if($user['alertMethod']=='notification') {         
+  //             $this->pushTestNoticeTo($user);
+  //         } elseif($user['alertMethod']=='email') {
+  //             flog( "        pushTestEmailTo(".$user['alertDest']."\n");
+  //             $this->pushTestEmailTo($user, $event, $liveObj);
+  //         } elseif($user['alertMethod']=='sms') {
+  //             flog( "        pushTestSmsTo(".$user['alertDest']."\n");
+  //             $this->pushTestSmsTo($user);
+  //         }
           
-        }  
-        $this->resetUserNotificationTestRequest($userID);
-      } else {
-          flog( "Document ". $document->id(). " does not exist!\n");
-      }     
-    }
-    if($count) {
-      flog("\n          $count notification tests pushed\n");
-    } else {
-      flog(" = NONE\n");
-    }
+  //       }  
+  //       $this->resetUserNotificationTestRequest($userID);
+  //     } else {
+  //         flog( "Document ". $document->id(). " does not exist!\n");
+  //     }     
+  //   }
+  //   if($count) {
+  //     flog("\n          $count notification tests pushed\n");
+  //   } else {
+  //     flog(" = NONE\n");
+  //   }
     
-  }
+  // }
 
-  public function resetUserNotificationTestRequest($userID) {
-    $time = getNow();
-    $this->db->collection('user_devices')
-    ->document($userID)
-    ->set(['alertTestRequest'=> false, 'alertTestedTS' => $time],['merge'=>true]);
-  }   
+  // public function resetUserNotificationTestRequest($userID) {
+  //   $time = getNow();
+  //   $this->db->collection('user_devices')
+  //   ->document($userID)
+  //   ->set(['alertTestRequest'=> false, 'alertTestedTS' => $time],['merge'=>true]);
+  // }   
 
   public function triggerEvent($event, $liveObj) {
       //Error check for bad region data
@@ -193,11 +193,11 @@ class AlertsModel extends Firestore {
               if($user['subscription']['is_enabled']) {
                   if($user['alertMethod']=='notification') {  
                       flog( "pushNoticeTo(".$user['subscription']['auth'].") for event ".$event."\n"); 
-                      $apubID = $this->getApubID($liveObj->liveRegion); //Method in parent       
-                      $this->pushNoticeTo($user, $event, $apubID, $liveObj);
-                  } elseif($user['alertMethod']=='email') {
-                      flog( "pushEmailTo(".$user['alertDest'].") for event ".$event."\n");
-                      $this->pushEmailTo($user, $event, $liveObj);
+                      $alertID = $this->getAlertID($liveObj->liveRegion); //Method in parent       
+                      $this->pushNoticeTo($user, $event, $alertID, $liveObj);
+                  // } elseif($user['alertMethod']=='email') {
+                  //     flog( "pushEmailTo(".$user['alertDest'].") for event ".$event."\n");
+                  //     $this->pushEmailTo($user, $event, $liveObj);
                   } elseif($user['alertMethod']=='sms') {
                       flog( "pushSmsTo(".$user['alertDest'].") for event ".$event."\n");
                       $this->pushSmsTo($user, $event, $liveObj);
@@ -244,7 +244,7 @@ class AlertsModel extends Firestore {
     flog( "Sent test SMS message to ".$phone."  Report: ".$report."\n");
   }
 
-  public function pushNoticeTo($user, $event, $apubID, $liveObj) {
+  public function pushNoticeTo($user, $event, $alertID, $liveObj) {
     //Prepare notification message
     $messageTxt = $this->buildAlertMessage(
             $event, 
@@ -256,8 +256,8 @@ class AlertsModel extends Firestore {
             $liveObj->liveLastLon,
             $liveObj->liveLocation->description[0]
         );
-    flog("pushNoticeTo(".$user['subscription']['auth'].", ".$event.", ".$apubID.", ".$liveObj->liveName." \nMessageTxt: ".$messageTxt);
-    $report = $this->messageController->sendOneNotification($user, $messageTxt, $apubID, $event);
+    flog("pushNoticeTo(".$user['subscription']['auth'].", ".$event.", ".$alertID.", ".$liveObj->liveName." \nMessageTxt: ".$messageTxt);
+    $report = $this->messageController->sendOneNotification($user, $messageTxt, $alertID, $event);
 
     if($report->isSuccess()) {
       flog( "Webpush success.\n");
@@ -282,30 +282,30 @@ class AlertsModel extends Firestore {
     }	
   }
 
-  public function pushEmailTo($user, $event, $liveObj) {
-      $address = $user['alertDest'];
-      $subject = "CRT Notice for ".$liveObj->liveName;
-      $message = $this->buildAlertMessage(
-          $event, 
-          $liveObj->liveName, 
-          $liveObj->liveVessel->vesselType, 
-          $liveObj->liveDirection,
-          $liveObj->liveLocation->eventTS,
-          $liveObj->liveLastLat,
-          $liveObj->liveLastLon,
-          $liveObj->liveLocation->description[1]
-      );
-      $report = $this->messageController->sendEmail($address, $subject, $message);
-      flog( $report); 
-  }
+  // public function pushEmailTo($user, $event, $liveObj) {
+  //     $address = $user['alertDest'];
+  //     $subject = "CRT Notice for ".$liveObj->liveName;
+  //     $message = $this->buildAlertMessage(
+  //         $event, 
+  //         $liveObj->liveName, 
+  //         $liveObj->liveVessel->vesselType, 
+  //         $liveObj->liveDirection,
+  //         $liveObj->liveLocation->eventTS,
+  //         $liveObj->liveLastLat,
+  //         $liveObj->liveLastLon,
+  //         $liveObj->liveLocation->description[1]
+  //     );
+  //     $report = $this->messageController->sendEmail($address, $subject, $message);
+  //     flog( $report); 
+  // }
 
-  public function pushTestEmailTo($user) {
-    $address = $user['alertDest'];
-      $subject = "CRT Notice for Test Vessel";
-      $message = "This is a test notification message requested by the user.";
-      $report = $this->messageController->sendEmail($address, $subject, $message);
-      flog( $report); 
-  }
+  // public function pushTestEmailTo($user) {
+  //   $address = $user['alertDest'];
+  //     $subject = "CRT Notice for Test Vessel";
+  //     $message = "This is a test notification message requested by the user.";
+  //     $report = $this->messageController->sendEmail($address, $subject, $message);
+  //     flog( $report); 
+  // }
 
   public function buildAlertMessage($event, $vesselName, $vesselType, $direction, $ts, $lat, $lon, $locDesc) {
     //$loc = ""; 
@@ -319,9 +319,11 @@ class AlertsModel extends Firestore {
   }
 
   public function buildVoiceMessage($event, $vesselName, $vesselType, $direction, $ts, $lat, $lon, $locDesc) {
+    $str = "h:i a";
+    $time = date($str, $ts + getTimeOffset());
     $txt = $direction=='undetermined' ? "" : "Traveling ".$direction.", ";
     $txt .= str_replace('vessel', '', $vesselType);
-    $txt .= " Vessel, ".$vesselName.", is ".$locDesc;
+    $txt .= " Vessel, ".$vesselName.", passed ".$locDesc. " at ".$time;
     $txt .= ".";
     return $txt;
   }
@@ -337,7 +339,7 @@ class AlertsModel extends Firestore {
     }
     $region = $liveScan->liveRegion;
     $vesselType = $liveScan->liveVessel==null ? "" : $liveScan->liveVessel->vesselType;
-    $apubID = $this->getApubID($region) + 1; //Method in parent
+    $alertID = $this->getAlertID() + 1; //Method in parent
     $type  = strpos($liveScan->liveVessel->vesselType, "assenger") ? "p" : "a";
     $arrName = $type=='p' ? 'alertsPassenger' : 'alertsAll';
     $txt = $this->buildAlertMessage(
@@ -350,10 +352,10 @@ class AlertsModel extends Firestore {
       $liveScan->liveInitLon,
       $liveScan->liveLocation->description[0]
     );
-    //Build voice file name based on event, direction & vesselID
-    $voiceFileName = substr($event, 0,1).substr($event, -2,1).$liveScan->liveVesselID.".mp3";
-    flog( "  AlertsModel::publishAlertMessage() voiceFileName: $voiceFileName, apubID: $apubID\n");
-    $apubVoiceUrl = $this->cs->image_base."voice/".$voiceFileName;
+    //Build voice file name based on alertID
+    $voiceFileName = "vm".$alertID.".mp3";
+    flog( "  AlertsModel::publishAlertMessage() voiceFileName: $voiceFileName, alertID: $alertID\n");
+    $alertVoiceUrl = $this->cs->image_base."voice/".$voiceFileName;
     //Build text for voice synthesis
     $voiceTxt = $this->buildVoiceMessage(
       $event, 
@@ -366,55 +368,55 @@ class AlertsModel extends Firestore {
       $liveScan->liveLocation->description[1]
     );
     flog('$voiceTxt: '.$voiceTxt."\n");
-    $this->generateVoice($voiceFileName, $apubVoiceUrl, $voiceTxt);
+    $this->generateVoice($voiceFileName, $alertVoiceUrl, $voiceTxt);
     $data = [
-        'apubID'=>$apubID,
-        'apubTS'=>$ts,
-        'apubDate'=>$this->serverTimestamp(), 
-        'apubText'=>$txt,
-        'apubType'=> $type,
-        'apubVesselID'=>$liveScan->liveVesselID,
-        'apubVesselImageUrl' => $liveScan->liveVessel->vesselImageUrl,
-        'apubVoiceUrl' => $apubVoiceUrl,
-        'apubVesselName' => $liveScan->liveName, 
-        'apubEvent'=>$event, 
-        'apubDir'=>$liveScan->liveDirection,
-        'apubRegion'=>$liveScan->liveRegion
+        'alertID'=>$alertID,
+        'alertTS'=>$ts,
+        'alertDate'=>$this->serverTimestamp(), 
+        'alertText'=>$txt,
+        'alertType'=> $type,
+        'alertVesselID'=>$liveScan->liveVesselID,
+        'alertVesselImageUrl' => $liveScan->liveVessel->vesselImageUrl,
+        'alertVoiceUrl' => $alertVoiceUrl,
+        'alertVesselName' => $liveScan->liveName, 
+        'alertEvent'=>$event, 
+        'alertDir'=>$liveScan->liveDirection,
+        'alertIsWatched' => $liveScan->vesselWatchOn,
+        'alertRangeMile'=>$liveScan->rangeMile
     ];
     //Add new Alert document for perm record
-    // switch($region) {
-    //   case "qc":  
-    //     $collection = "AlertpublishQC"; 
-    //     $arrName = $type=='p' ? 'alertsPassengerQC':'alertsAllQC'; 
-    //     break;                     
-    //   case "clinton":
-    //   default:   
-    //     $collection = "Alertpublish";
-    //     $arrName = $type=='p' ? 'alertsPassenger' : 'alertsAll';
-    //     break;
-    // }
-    $this->db->collection("Alertpublish")->document(strval($apubID))->set($data);
-    //Save new apubID to admin to trigger JS
-    $this->stepApubID($region);
+    //[Firestore depricated]$this->db->collection("Alertpublish")->document(strval($alertID))->set($data);
+    //Publish alert to MongoDBvia REST API
+    $url1 = $this->apiUrl."/waypointalerts/".$alertID;
+    $responseMongo = put_page($url1, $data);
+    if($responseMongo['http_code'] != 200) {
+      flog("AlertsModel::publishAlertMessage() failed with REST Message ${responseMongo['message']}.\n");
+      return false;
+    } else {
+      flog("AlertsModel::publishAlertMessage() published alert $alertID.\n");
+      //Since the alert is published update the ControlData document with the new alertID.
+      $this->stepAlertID();
+      return true;
+    }
     //Also update collective alert list queue (a or p type)...
     
-    $len = count($this->daemon->$arrName);
-/* This is source of an error when len == 0 the array key becomes -1.   We need to rebuild the array from previous single alerts 
-*/
-   if($len<20) {
-    //If alerts array is incomplete, rebuild it from db.
-    $this->daemon->$arrName = $this->rebuildPublishedAlerts($type , "Alertpublish", $arrName);
-   }
+//     $len = count($this->daemon->$arrName);
+// /* This is source of an error when len == 0 the array key becomes -1.   We need to rebuild the array from previous single alerts 
+// */
+//    if($len<20) {
+//     //If alerts array is incomplete, rebuild it from db.
+//     $this->daemon->$arrName = $this->rebuildPublishedAlerts($type , "Alertpublish", $arrName);
+//    }
 
-    $this->daemon->$arrName = objectQueue($this->daemon->$arrName, $data, 20);
-    $len = count($this->daemon->$arrName);
-    flog("Last $arrName obj in $len sized array after queue update. Region is $region\n");
-    //...and save as db document
-    $sref = $type=='p' ? 'setAlertsPassenger' : 'setAlertsAll';
-    $this->$sref($this->daemon->$arrName, $region);
-    //Use updated array to write RSS files
-    $this->generateRss($type, $region);
-    return true;
+//     $this->daemon->$arrName = objectQueue($this->daemon->$arrName, $data, 20);
+//     $len = count($this->daemon->$arrName);
+//     flog("Last $arrName obj in $len sized array after queue update. Region is $region\n");
+//     //...and save as db document
+//     $sref = $type=='p' ? 'setAlertsPassenger' : 'setAlertsAll';
+//     $this->$sref($this->daemon->$arrName, $region);
+//     //Use updated array to write RSS files
+//     $this->generateRss($type, $region);
+//     return true;
   }
 
   public function rebuildPublishedAlerts($type,  $collection, $arrName) {
@@ -422,7 +424,7 @@ class AlertsModel extends Firestore {
     //Reads most recent published alerts and returns 20 of type all
     flog("  REBUILDING $arrName array from $collection for type $type\n ");
     $docRef = $this->db->collection($collection);
-    $query = $docRef->where('apubType', '==', $type)->orderBy('apubTS', 'DESC')->limit(20);
+    $query = $docRef->where('alertType', '==', $type)->orderBy('alertTS', 'DESC')->limit(20);
     $documents = $query->documents();
     foreach($documents as $document) {
         if($document->exists()) {
@@ -441,7 +443,7 @@ class AlertsModel extends Firestore {
     $ts = time();
     $region = $liveScan->liveRegion;
     $vesselType = $liveScan->liveVessel==null ? "" : $liveScan->liveVessel->vesselType;
-    $vpubID = $this->getVpubID($region) + 1; //Method in parent
+    $voiceID = $this->getVoiceID() + 1; //Method in parent
     $type  = strpos($liveScan->liveVessel->vesselType, "assenger") ? "p" : "a";
     $type = $liveScan->liveVessel->vesselWatchOn ? "p": $type;
     if($type=='a') {
@@ -541,7 +543,7 @@ class AlertsModel extends Firestore {
       $offset = getTimeOffset();
       $time   = time();
       $arrLen = count($documentArr);
-      $endTS  = $documentArr[$arrLen-1]['apubTS'];
+      $endTS  = $documentArr[$arrLen-1]['alertTS'];
       $pubdate = date($str, ($endTS+$offset));
   
       //Begin building rss XML document
@@ -558,13 +560,13 @@ _END;
       //Loop through returned data
       $items = "";
       foreach($documentArr as $data) {
-          $vesselID  = $data['apubVesselID'];
-          $alertID   = $data['apubID'];
+          $vesselID  = $data['alertVesselID'];
+          $alertID   = $data['alertID'];
           $vesselLink = $baseUrl."/alerts/waypoint/".$alertID;
-          $vesselName  = $data['apubVesselName'];
-          $itemPubDate = date( $str, ($data['apubTS']+$offset) );
-          $vesselImg  = $data['apubVesselImageUrl'];
-          $text       = htmlentities($data['apubText']);
+          $vesselName  = $data['alertVesselName'];
+          $itemPubDate = date( $str, ($data['alertTS']+$offset) );
+          $vesselImg  = $data['alertVesselImageUrl'];
+          $text       = htmlentities($data['alertText']);
           $title      = "Notice# ".$alertID." ".$text;
           $items .= "<item>\n\t\t<title>$title</title>\n\t\t<description>$text</description>\n\t\t"
                   ."<pubDate>$itemPubDate</pubDate>\n\t\t<link>$vesselLink</link>\n\t"

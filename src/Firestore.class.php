@@ -70,116 +70,116 @@ class Firestore {
   }
   
   // Removed region selection 7/12/25
-  public function stepApubID_Old($region) {
-   //Get current apubID from the admin document
-    $admin = $this->db->collection('Passages')->document('Admin')->snapshot();
-    $field = 'lastApubID'; 
-    $apubID = $admin->data()[$field];
-    //increment it
-    $apubID++;
-    flog("stepApubID(): $apubID\n");
-    //Update the admin document with the new apubID
-    $this->db->collection('Passages')
-        ->document('Admin')
-        ->set([$field=>$apubID], ['merge'=>true]);
-    return $apubID;
-  }
+  // public function stepApubID_Old($region) {
+  //  //Get current apubID from the admin document
+  //   $admin = $this->db->collection('Passages')->document('Admin')->snapshot();
+  //   $field = 'lastApubID'; 
+  //   $apubID = $admin->data()[$field];
+  //   //increment it
+  //   $apubID++;
+  //   flog("stepApubID(): $apubID\n");
+  //   //Update the admin document with the new apubID
+  //   $this->db->collection('Passages')
+  //       ->document('Admin')
+  //       ->set([$field=>$apubID], ['merge'=>true]);
+  //   return $apubID;
+  // }
 
-  public function stepApubID() {
-    $apubID = $this->getApubID();
-    if($apubID === false) {
-        flog("stepApubID() failed to retrieve lastApubID from MongoDB.\n");
+  public function stepAlertID() {
+    $alertID = $this->getAlertID();
+    if($alertID === false) {
+        flog("stepAlertID() failed to retrieve lastAlertID from MongoDB.\n");
         return false;
     }
-    $apubID++;
-      flog("stepApubID(): $apubID\n");
+    $alertID++;
+      flog("stepAlertID(): $alertID\n");
     $url = $this->apiUrl."/live/ControlData";
     $data = [
-        'lastApubID' => $apubID
+        'lastAlertID' => $alertID
     ];
     $responseMongo = put_page($url, $data);
 
     if($responseMongo['http_code'] == 200) {
-        flog("stepApubID() updated to $apubID\n");
-        return $apubID;
+        flog("stepAlertID() updated to $alertID\n");
+        return $alertID;
     } else {
-        flog("stepApubID() failed with REST Message ${responseMongo['message']}.\n");
+        flog("stepAlertID() failed with REST Message ${responseMongo['message']}.\n");
         return false;
     }
   }
 
-  // Removed region selection 7/12/25 
-  public function getApubID_Old($region) {
-    $admin = $this->db->collection('Passages')->document('Admin')->snapshot();
-    $field = 'lastApubID';
-    $apubID = $admin->data()[$field];
-    return $apubID;
-  }
+  // // Removed region selection 7/12/25 
+  // public function getApubID_Old($region) {
+  //   $admin = $this->db->collection('Passages')->document('Admin')->snapshot();
+  //   $field = 'lastApubID';
+  //   $apubID = $admin->data()[$field];
+  //   return $apubID;
+  // }
 
-  public function getApubID() {
+  public function getAlertID() {
       $url = $this->apiUrl."/live/ControlData";
       $responseMongo = grab_page($url);
-      if($responseMongo && isset($responseMongo['lastApubID'])) {
-          return $responseMongo['lastApubID'];
+      if($responseMongo && isset($responseMongo['lastAlertID'])) {
+          return $responseMongo['lastAlertID'];
       } else {
-          flog("getApubID() failed to retrieve lastApubID from MongoDB.\n");
+          flog("getAlertID() failed to retrieve lastAlertID from MongoDB.\n");
           return false;
       }
   }
 
-  public function stepVpubID_Old($region) {
-    $admin = $this->db->collection('Passages')->document('Admin')->snapshot();
-    //$field = $region=='qc'? 'lastQcVpubID' : 'lastVpubID';
-    //Altered 9/18/23 to share vpub directory and ids
-    $field = 'lastVpubID';
-    $vpubID = $admin->data()[$field];
-    $vpubID++;
-    flog("stepVpubID(): $vpubID\n");
-    $this->db->collection('Passages')
-        ->document('Admin')
-        ->set([$field=>$vpubID], ['merge'=>true]);
-    return $vpubID;
-  }
+  // public function stepVpubID_Old($region) {
+  //   $admin = $this->db->collection('Passages')->document('Admin')->snapshot();
+  //   //$field = $region=='qc'? 'lastQcVpubID' : 'lastVpubID';
+  //   //Altered 9/18/23 to share vpub directory and ids
+  //   $field = 'lastVpubID';
+  //   $vpubID = $admin->data()[$field];
+  //   $vpubID++;
+  //   flog("stepVpubID(): $vpubID\n");
+  //   $this->db->collection('Passages')
+  //       ->document('Admin')
+  //       ->set([$field=>$vpubID], ['merge'=>true]);
+  //   return $vpubID;
+  // }
 
-  public function stepVpubID() {
-    $vpubID = $this->getVpubID();
-    if($vpubID === false) {
-        flog("stepVpubID() failed to retrieve lastVpubID from MongoDB.\n");
+  public function stepVoiceID() {
+    $voiceID = $this->getVoiceID();
+    if($voiceID === false) {
+        flog("stepVoiceID() failed to retrieve lastVoiceID from MongoDB.\n");
         return false;
     }
-    $vpubID++;
-      flog("stepVpubID(): $vpubID\n"); 
+    $voiceID++;
+      flog("stepVoiceID(): $voiceID\n"); 
     $url = $this->apiUrl."/live/ControlData";
     $data = [
-        'lastVpubID' => $vpubID
+        'lastVoiceID' => $voiceID
     ];
     $responseMongo = put_page($url, $data);
 
     if($responseMongo['http_code'] == 200) {
-        flog("stepVpubID() updated to $vpubID\n");
-        return $vpubID;
+        flog("stepVoiceID() updated to $voiceID\n");
+        return $voiceID;
     } else {
-        flog("stepVpubID() failed with REST Message ${responseMongo['message']}.\n");
+        flog("stepVoiceID() failed with REST Message {$responseMongo['message']}\n");
         return false;
     }
   }
    
-  public function getVpubID_Old($region) {
-    $admin = $this->db->collection('Passages')->document('Admin')->snapshot();
-    //Altered 9/18/23 to put all in one
-    //$field = $region=='qc'? 'lastQcVpubID' : 'lastVpubID';
-    $field = 'lastVpubID';
-    $vpubID = $admin->data()[$field];
-    return $vpubID;
-  }
+  // public function getVpubID_Old($region) {
+  //   $admin = $this->db->collection('Passages')->document('Admin')->snapshot();
+  //   //Altered 9/18/23 to put all in one
+  //   //$field = $region=='qc'? 'lastQcVpubID' : 'lastVpubID';
+  //   $field = 'lastVpubID';
+  //   $vpubID = $admin->data()[$field];
+  //   return $vpubID;
+  // }
 
-  public function getVpubID() {
+  public function getVoiceID() {
       $url = $this->apiUrl."/live/ControlData";
       $responseMongo = grab_page($url);
-      if($responseMongo && isset($responseMongo['lastVpubID'])) {
-          return $responseMongo['lastVpubID'];
+      if($responseMongo && isset($responseMongo['lastVoiceID'])) {
+          return $responseMongo['lastVoiceID'];
       } else {
-          flog("getVpubID() failed to retrieve lastVpubID from MongoDB.\n");
+          flog("getVoiceID() failed to retrieve lastVoiceID from MongoDB.\n");
           return false;
       }
   }

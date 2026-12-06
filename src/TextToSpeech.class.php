@@ -4,6 +4,7 @@ if(php_sapi_name() !='cli') { exit('No direct script access allowed.');}
 # Imports the Google Cloud client library
 use Google\Cloud\TextToSpeech\V1\AudioConfig;
 use Google\Cloud\TextToSpeech\V1\AudioEncoding;
+use Google\Cloud\TextToSpeech\V1\SsmlVoiceGender;
 use Google\Cloud\TextToSpeech\V1\SynthesisInput;
 use Google\Cloud\TextToSpeech\V1\TextToSpeechClient;
 use Google\Cloud\TextToSpeech\V1\VoiceSelectionParams;
@@ -23,26 +24,25 @@ use Google\Cloud\TextToSpeech\V1\VoiceSelectionParams;
 
 class MyTextToSpeech {
   public  $voice_names = [
-    "en-US-Wav-enet-G",
-    "en-US-Wav-enet-H",
-    "en-US-Wav-enet-I",
-    "en-US-Wav-enet-J",
-    "en-US-Wav-enet-A",
-    "en-US-Wav-enet-B",
-    "en-US-Wav-enet-C",
-    "en-US-Wav-enet-D",
-    "en-US-Wav-enet-E",
-    "en-US-Wav-enet-F",
+    // Neural2 voices (highest quality, recommended)
+    "en-US-Neural2-A",
+    "en-US-Neural2-C",
+    "en-US-Neural2-E",
+    "en-US-Neural2-F",
+    "en-US-Neural2-G",
+    "en-US-Neural2-H",
+    "en-US-Neural2-I",
+    "en-US-Neural2-J",
+    // Journey voices (premium quality)
+    "en-US-Journey-F",
+    "en-US-Journey-D",
+    // Standard voices (backward compatibility)
     "en-US-Standard-A",
     "en-US-Standard-B",
     "en-US-Standard-C",
     "en-US-Standard-D",
     "en-US-Standard-E",
-    "en-US-Standard-F",
-    "en-US-Standard-G",
-    "en-US-Standard-H",
-    "en-US-Standard-I",
-    "en-US-Standard-J"
+    "en-US-Standard-F"
   ];
 
   public $client;
@@ -84,18 +84,16 @@ class MyTextToSpeech {
   }
 
   public function getSpeech($textString, $name, $gender) {
-    //Randomize voice
     flog("MyTextToSpeech::getSpeech($textString) using voice \n");
     $this->input->setText($textString);
     $this->voice->setName($name);
-    $gender = $gender=='MALE'? 1: 2;
-    $this->voice->setSsmlGender($gender);
+    $genderEnum = $gender == 'MALE' ? SsmlVoiceGender::MALE : SsmlVoiceGender::FEMALE;
+    $this->voice->setSsmlGender($genderEnum);
     $response = $this->client->synthesizeSpeech(
       $this->input,
       $this->voice,
       $this->audioConfig
     );
-    //Return audio context to be saved as file
     $content = $response->getAudioContent();
     return $content;
   }

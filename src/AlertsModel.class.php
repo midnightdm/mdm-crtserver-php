@@ -21,6 +21,7 @@ class AlertsModel extends Firestore {
       parent::__construct(['name' => 'Alertpublish']);
       //flog("INIT: AlertsModel\n");
       global $config;
+      /** @var array<string, mixed> $config */
       $this->appPath = $config['appPath'];
       //Initialize Messages contoller
       $this->messageController = new Messages($config);
@@ -465,15 +466,15 @@ class AlertsModel extends Firestore {
     $region = $liveScan->liveRegion;
     $vesselType = $liveScan->liveVessel==null ? "" : $liveScan->liveVessel->vesselType;
     $voiceID = $this->getVoiceID() + 1; //Method in parent
-    $type  = strpos($liveScan->liveVessel->vesselType, "assenger") ? "p" : "a";
+    //$type  = strpos($liveScan->liveVessel->vesselType, "assenger") ? "p" : "a";
     $type = $liveScan->liveVessel->vesselWatchOn ? "p": $type;
     if($type=='a') {
       trigger_error("Non passenger vessel sent to AlertsModel::announcePassengerProgress() function.");
     }
     //Build voice file name based on event & vesselID
     $voiceFileName = $event.$liveScan->liveVesselID.".mp3";    
-    flog( "AlertsModel::announcePassengerProgress() voiceFileName: $voiceFileName, vpubID: $vpubID\n");
-    $vpubVoiceUrl = $this->cs->image_base."voice/".$voiceFileName;
+    flog( "AlertsModel::announcePassengerProgress() voiceFileName: $voiceFileName, voiceID: $voiceID\n");
+    $voiceUrl = $this->cs->image_base."voice/".$voiceFileName;
     //Build text for voice synthesis
     $voiceTxt = $this->buildVoiceMessage(
       $event, 
@@ -486,27 +487,27 @@ class AlertsModel extends Firestore {
       $liveScan->liveLocation->description[1]
     );
     flog('$voiceTxt: '.$voiceTxt."\n");
-    $this->generateVoice($voiceFileName, $vpubVoiceUrl, $voiceTxt);
+    $this->generateVoice($voiceFileName, $voiceUrl, $voiceTxt);
     $data = [
-        'vpubID'=>$vpubID,
-        'vpubTS'=>$ts,
-        'vpubDate' => $this->serverTimestamp(), 
-        'vpubText'=>$voiceTxt,
-        'vpubType'=> $type,
-        'vpubVesselID'=>$liveScan->liveVesselID,
-        'vpubVesselImageUrl' => $liveScan->liveVessel->vesselImageUrl,
-        'vpubVoiceUrl' => $vpubVoiceUrl,
-        'vpubVesselName' => $liveScan->liveName, 
-        'vpubEvent'=>$event, 
-        'vpubDir'=>$liveScan->liveDirection,
-        'vpubRegion'=>$liveScan->liveRegion
+        'voiceID'=>$voiceID,
+        'voiceTS'=>$ts,
+        'voiceDate' => $this->serverTimestamp(), 
+        'voiceText'=>$voiceTxt,
+        'voiceType'=> $type,
+        'voiceVesselID'=>$liveScan->liveVesselID,
+        'voiceVesselImageUrl' => $liveScan->liveVessel->vesselImageUrl,
+        'voiceVoiceUrl' => $voiceUrl,
+        'voiceVesselName' => $liveScan->liveName, 
+        'voiceEvent'=>$event, 
+        'voiceDir'=>$liveScan->liveDirection,
+        'voiceRegion'=>$liveScan->liveRegion
     ];
     //Add new db document for perm record
     // flog("announcePassengerProgress region is ".$region);
     $collection = "Voicepublish";
-    $this->db->collection($collection)->document(strval($vpubID))->set($data);
-    //Now save new vpubID to admin which trips JS event
-    $this->stepVpubID($region);
+    $this->db->collection($collection)->document(strval($voiceID))->set($data);
+    //Now save new voiceID to admin which trips JS event
+    $this->stepVoiceID($region);
 }
 
   public function generateVoice($fileName, $fullUrl, $text) {

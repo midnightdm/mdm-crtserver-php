@@ -41,6 +41,7 @@ class Firestore {
   public function __construct($collection) {
     //echo var_dump($collection);
     global $config;
+    /** @var array<string, mixed> $config */
 
 
 
